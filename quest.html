@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quest Map — KidQuest Learning</title>
+<meta name="description" content="Play the KidQuest map: 10 quest nodes of Math, English, Bangla, Science, Geography and Coding questions. Earn stars, XP and badges.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site" id="site-header"></header>
+<main><section><div class="wrap">
+ <span class="eyebrow">🗺️ The Quest Map</span><h1>Ten stops to Champion Castle</h1>
+ <p class="lead">Tap an unlocked node and answer 3 questions. Score at least 2 to unlock the next stop. Every correct answer earns ⭐ stars and ⚡ XP — saved on this device, so your adventure is right where you left it.</p>
+ <div class="kpirow" id="questStats" style="margin:24px 0"></div>
+ <div class="card" style="margin-bottom:24px"><div style="display:flex;justify-content:space-between;font-weight:800"><span>Quest progress</span><span id="questProgressText"></span></div>
+ <div class="progressbar" style="margin-top:10px"><i id="questProgress" style="width:0%"></i></div></div>
+ <div class="grid g2" style="align-items:start">
+  <div class="mapwrap"><div class="questpath" id="questMap"></div></div>
+  <div>
+   <div class="card" id="dailyCard" style="margin-bottom:20px"></div>
+   <div class="card"><h3>🏅 Badge wall</h3><p class="meta">Badges unlock as you quest, enrol and keep your streak alive.</p>
+   <div class="badgewall" id="badgeWall"></div></div>
+   <div class="card" style="margin-top:20px"><h3>How scoring works</h3>
+   <ul style="line-height:2;font-weight:700"><li>✅ Correct answer: +10 ⭐ and +20 ⚡ XP</li>
+   <li>🔓 2 of 3 correct: next node unlocks</li><li>☀️ Daily challenge: +15 ⭐ and +30 ⚡ XP</li>
+   <li>🔥 Play on back-to-back days to grow your streak</li></ul>
+   <a class="btn teal" href="courses.html">Turn quest skills into a course</a></div>
+  </div>
+ </div>
+</div></section></main>
+<footer class="site" id="site-footer"></footer>
+<script src="app.js"></script></body></html>

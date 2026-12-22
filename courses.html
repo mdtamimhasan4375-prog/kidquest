@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Courses — KidQuest Learning</title>
+<meta name="description" content="12 quest-style courses for ages 4–12: Math, English, Bangla, Science, Coding, Art, Geography and Music. From ৳499/month.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site" id="site-header"></header>
+<main><section><div class="wrap">
+ <span class="eyebrow">🎒 Course catalogue</span><h1>Every course is a quest</h1>
+ <p class="lead">Search, filter by subject and age, save favourites with the heart, and open any curriculum before you enrol. Enrolled courses appear in your dashboard with progress tracking.</p>
+ <div class="chiprow" id="subjectChips"></div>
+ <div class="toolbar">
+  <input id="courseSearch" type="search" placeholder="🔍 Search courses… e.g. coding, bangla, fractions" aria-label="Search courses">
+  <select id="ageFilter" aria-label="Age band"><option value="All">All ages</option><option>4–6</option><option>7–9</option><option>10–12</option></select>
+  <select id="sortBy" aria-label="Sort courses"><option value="popular">Most popular</option><option value="rating">Highest rated</option>
+  <option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select>
+  <label style="font-weight:800;display:flex;gap:8px;align-items:center"><input type="checkbox" id="favOnly" style="width:auto"> ♥ Favourites only</label>
+ </div>
+ <p class="meta" id="courseCount"></p>
+ <div class="grid g3" id="courseGrid"></div>
+ <div class="ctaband" style="margin-top:44px"><h2>Not sure where to start?</h2>
+ <p>Book a free trial class and a teacher will place your child at exactly the right level.</p>
+ <a class="btn" href="teachers.html" style="background:#fff;color:var(--violet);box-shadow:0 5px 0 rgba(0,0,0,.25)">Book a free trial</a>
+ <a class="btn ghost" href="pricing.html">Compare plans</a></div>
+</div></section></main>
+<footer class="site" id="site-footer"></footer>
+<script src="app.js"></script></body></html>

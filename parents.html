@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parent Dashboard — KidQuest Learning</title>
+<meta name="description" content="See each child's subject progress, weekly activity, stars and badges. Set screen-time goals and print progress summaries.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site" id="site-header"></header>
+<main><section><div class="wrap">
+ <span class="eyebrow">👨‍👩‍👧 For parents</span><h1>The parent dashboard</h1>
+ <p class="lead">Everything below is live: add your children, watch subject progress grow as they enrol and quest, set family goals, and print a summary for the fridge or the school file.</p>
+ <div class="grid g2" style="align-items:start;margin-top:28px">
+  <div class="card"><h3>🧒 Child profiles</h3><div id="childList"></div>
+   <form id="addChildForm" style="margin-top:16px">
+    <div class="field"><label>Child's name</label><input id="childName" placeholder="e.g. Ayan"></div>
+    <div class="field"><label>Age (4–12)</label><input id="childAge" type="number" min="4" max="12" placeholder="8"></div>
+    <p class="err-msg" id="childErr"></p><button class="btn teal">Add child profile</button></form></div>
+  <div class="card"><h3>📊 Subject progress</h3><div id="subjectProgress"></div></div>
+  <div class="card"><h3>📅 Weekly activity (minutes)</h3><div class="bars" id="weekChart"></div>
+   <p class="hint">Saturday to Friday. Short, regular sessions beat one long marathon — our teachers recommend 25–40 minutes a day.</p></div>
+  <div class="card"><h3>⚙️ Family goals & screen time</h3>
+   <form id="settingsForm">
+    <div class="field"><label>Daily screen-time limit (minutes)</label><input id="screenTime" type="number" min="10" max="300" step="5"></div>
+    <div class="field"><label>Weekly lesson goal</label><input id="weeklyGoal" type="number" min="1" max="21"></div>
+    <div class="field"><label>Progress report</label><select id="reportFreq">
+     <option value="weekly">Weekly summary</option><option value="monthly">Monthly summary</option><option value="off">No email reports</option></select></div>
+    <button class="btn">Save family settings</button></form>
+   <p style="margin-top:16px"><button class="btn ghost no-print" id="printBtn">🖨️ Printable progress summary</button></p></div>
+ </div>
+ <section style="padding-bottom:0"><div class="split">
+  <img src="images/siblings.jpg" alt="Siblings reading a book together at home">
+  <div><span class="eyebrow">Safety & privacy</span><h2>Built safe for children, controlled by parents</h2>
+  <ul style="line-height:2;font-weight:700">
+   <li>🔒 Accounts belong to parents — children never enter personal details</li>
+   <li>🚫 No advertisements and no public chat, ever</li>
+   <li>🎥 Live classes are teacher-led, with parent-visible schedules</li>
+   <li>🛡️ Passwords are stored only as secure hashes on your device and are never sent anywhere from this site</li>
+   <li>📞 Bangla & English parent support, 8am–10pm, every day</li></ul>
+  <a class="btn violet" href="faq.html">Read the parent FAQ</a></div>
+ </div></section>
+</div></section></main>
+<footer class="site" id="site-footer"></footer>
+<script src="app.js"></script></body></html>

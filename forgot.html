@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset Password — KidQuest Learning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="site" id="site-header"></header>
+<main><section><div class="wrap">
+ <div class="card formcard"><div style="text-align:center;font-size:2.6rem">🔑</div>
+ <h1 style="text-align:center;font-size:2rem">Reset your password</h1>
+ <p class="meta" style="text-align:center">Enter your account email. You will get a reset code and answer your security question to set a new password.</p>
+ <form id="forgotStep1" novalidate>
+  <div class="field"><label>Account email</label><input id="fgEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+  <p class="err-msg" id="forgotErr"></p>
+  <button class="btn teal" style="width:100%;justify-content:center">Send reset code</button></form>
+ <form id="forgotForm" novalidate style="display:none">
+  <p class="card" id="fgCodeShow" style="background:var(--bg)"></p>
+  <div class="field"><label>Reset code</label><input id="fgCode" inputmode="numeric" placeholder="6-digit code"></div>
+  <div class="field"><label id="fgQuestionText">Security question</label><input id="fgAnswer" autocomplete="off" placeholder="Your answer"></div>
+  <div class="field"><label>New password (6+ characters)</label><input id="fgPw" type="password" autocomplete="new-password"></div>
+  <div class="field"><label>Confirm new password</label><input id="fgPw2" type="password" autocomplete="new-password"></div>
+  <p class="err-msg" id="forgotErr2"></p>
+  <button class="btn" style="width:100%;justify-content:center">Set new password</button></form>
+ <p style="text-align:center" class="meta">Remembered it? <a href="login.html" style="text-decoration:underline;font-weight:800">Back to log in</a></p>
+ </div>
+</div></section></main>
+<footer class="site" id="site-footer"></footer>
+<script src="app.js"></script></body></html>
